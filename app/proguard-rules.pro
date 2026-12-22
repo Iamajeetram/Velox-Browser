@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keep class com.velox.browser.downloader.** { *; }
+-keep class com.velox.browser.data.** { *; }

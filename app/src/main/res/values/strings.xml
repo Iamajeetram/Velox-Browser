@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Velox Browser</string>
+    <string name="downloads">Downloads</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="history">History</string>
+    <string name="customize_browser">Customize Browser</string>
+    <string name="url_hint">Search or type URL</string>
+    <string name="find_hint">Find in page…</string>
+</resources>

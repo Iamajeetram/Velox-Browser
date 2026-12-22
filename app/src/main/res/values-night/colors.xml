@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="velox_primary">#8AB4F8</color>
+    <color name="velox_on_primary">#121212</color>
+    <color name="velox_surface">#121212</color>
+    <color name="velox_surface_variant">#202124</color>
+    <color name="velox_text_primary">#E8EAED</color>
+    <color name="velox_text_secondary">#9AA0A6</color>
+    <color name="velox_incognito_bg">#1F1B24</color>
+</resources>
